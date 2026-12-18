@@ -8,12 +8,18 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="spine" role="navigation" aria-label="Sections">
+  <a href="#top"><span>Intro</span></a>
+  <a href="#work"><span>Work</span></a>
+  <a href="#cv"><span>CV</span></a>
+  <a href="#contact"><span>Contact</span></a>
+</div>
 <header class="navbar">
   <a href="#" class="logo">Yesugen</a>
-  <nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#work">Work</a><a href="#cv">CV</a><a class="nav-cta" href="#contact">Contact</a></nav>
 </header>
 <main>
-  <section class="hero">
+  <section id="top" class="hero">
     <div class="hero-text">
       <h1>I like design<br>and your<br>mom.</h1>
       <p class="intro">Integrating Mongolian heritage into architecture.</p>
@@ -27,29 +33,117 @@
   <section id="work" class="projects">
     <h2 class="section-heading">Selected works</h2>
     <div class="project-grid">
-      <!-- To add a work: copy one <figure> and change the file name and caption. -->
-      <figure class="project">
+      <!-- To add a work: copy one <figure>, then change the file name, the caption and the data-title, data-date, data-medium and data-desc text. The viewer picks it up automatically. -->
+      <figure class="project" data-title="Sketchbook page" data-date="30 January 2026" data-medium="Ink" data-desc="Ink studies of seated figures, layered with graffiti-style lettering. The page keeps its spiral binding, with a typed note and a Rothko quote in the margin.">
         <a class="frame" href="assets/images/project-02.jpg" target="_blank">
           <img src="assets/images/project-02.jpg" alt="Ink sketch of seated people" loading="lazy">
         </a>
         <figcaption><h3>Sketchbook page</h3><span>Ink, 30/I</span></figcaption>
       </figure>
-      <figure class="project">
+      <figure class="project" data-title="Ger and horse" data-date="" data-medium="Illustration, colour" data-desc="A ger beneath a sun with a face, a horse standing on a cloud, and poppies framed by a traditional ornamental border.">
         <a class="frame" href="assets/images/project-01.jpg" target="_blank">
           <img src="assets/images/project-01.jpg" alt="Colour illustration of a ger, horse and sun" loading="lazy">
         </a>
         <figcaption><h3>Ger and horse</h3><span>Illustration, colour</span></figcaption>
       </figure>
-      <figure class="project">
-        <div class="frame empty">Next drawing</div>
-        <figcaption><h3>Title</h3><span>Medium, year</span></figcaption>
+      <figure class="project" data-title="Project 03" data-date="" data-medium="" data-desc="">
+        <a class="frame" href="assets/images/project-03.png" target="_blank">
+          <img src="assets/images/project-03.png" alt="Drawing 03" loading="lazy">
+        </a>
+        <figcaption><h3>Project 03</h3><span>Medium, year</span></figcaption>
+      </figure>
+      <figure class="project" data-title="Project 04" data-date="" data-medium="" data-desc="">
+        <a class="frame" href="assets/images/project-04.png" target="_blank">
+          <img src="assets/images/project-04.png" alt="Drawing 04" loading="lazy">
+        </a>
+        <figcaption><h3>Project 04</h3><span>Medium, year</span></figcaption>
+      </figure>
+      <figure class="project" data-title="Project 05" data-date="" data-medium="" data-desc="">
+        <a class="frame" href="assets/images/project-05.png" target="_blank">
+          <img src="assets/images/project-05.png" alt="Drawing 05" loading="lazy">
+        </a>
+        <figcaption><h3>Project 05</h3><span>Medium, year</span></figcaption>
+      </figure>
+      <figure class="project wide" data-title="Project 06" data-date="" data-medium="" data-desc="">
+        <a class="frame landscape" href="assets/images/project-06.png" target="_blank">
+          <img src="assets/images/project-06.png" alt="Drawing 06" loading="lazy">
+        </a>
+        <figcaption><h3>Project 06</h3><span>Medium, year</span></figcaption>
+      </figure>
+      <figure class="project" data-title="Project 07" data-date="" data-medium="" data-desc="">
+        <a class="frame" href="assets/images/project-07.png" target="_blank">
+          <img src="assets/images/project-07.png" alt="Drawing 07" loading="lazy">
+        </a>
+        <figcaption><h3>Project 07</h3><span>Medium, year</span></figcaption>
+      </figure>
+      <figure class="project" data-title="Project 08" data-date="" data-medium="" data-desc="">
+        <a class="frame" href="assets/images/project-08.png" target="_blank">
+          <img src="assets/images/project-08.png" alt="Drawing 08" loading="lazy">
+        </a>
+        <figcaption><h3>Project 08</h3><span>Medium, year</span></figcaption>
+      </figure>
+      <figure class="project" data-title="Project 09" data-date="" data-medium="" data-desc="">
+        <a class="frame" href="assets/images/project-09.png" target="_blank">
+          <img src="assets/images/project-09.png" alt="Drawing 09" loading="lazy">
+        </a>
+        <figcaption><h3>Project 09</h3><span>Medium, year</span></figcaption>
+      </figure>
+      <figure class="project" data-title="Project 10" data-date="" data-medium="" data-desc="">
+        <a class="frame" href="assets/images/project-10.png" target="_blank">
+          <img src="assets/images/project-10.png" alt="Drawing 10" loading="lazy">
+        </a>
+        <figcaption><h3>Project 10</h3><span>Medium, year</span></figcaption>
+      </figure>
+      <figure class="project" data-title="Project 11" data-date="" data-medium="" data-desc="">
+        <a class="frame" href="assets/images/project-11.png" target="_blank">
+          <img src="assets/images/project-11.png" alt="Drawing 11" loading="lazy">
+        </a>
+        <figcaption><h3>Project 11</h3><span>Medium, year</span></figcaption>
+      </figure>
+      <figure class="project" data-title="Project 12" data-date="" data-medium="" data-desc="">
+        <a class="frame" href="assets/images/project-12.png" target="_blank">
+          <img src="assets/images/project-12.png" alt="Drawing 12" loading="lazy">
+        </a>
+        <figcaption><h3>Project 12</h3><span>Medium, year</span></figcaption>
+      </figure>
+      <figure class="project wide" data-title="Project 13" data-date="" data-medium="" data-desc="">
+        <a class="frame landscape" href="assets/images/project-13.png" target="_blank">
+          <img src="assets/images/project-13.png" alt="Drawing 13" loading="lazy">
+        </a>
+        <figcaption><h3>Project 13</h3><span>Medium, year</span></figcaption>
+      </figure>
+      <figure class="project wide" data-title="Project 14" data-date="" data-medium="" data-desc="">
+        <a class="frame landscape" href="assets/images/project-14.png" target="_blank">
+          <img src="assets/images/project-14.png" alt="Drawing 14" loading="lazy">
+        </a>
+        <figcaption><h3>Project 14</h3><span>Medium, year</span></figcaption>
       </figure>
     </div>
   </section>
 
-  <section id="about" class="about">
+  <section id="cv" class="cv">
     <h2>Designing with curiosity, precision and purpose.</h2>
-    <p>A short introduction about the architect, her background, design philosophy and approach to architecture.</p>
+    <div class="cv-grid">
+      <p class="cv-lead">A short introduction about the architect, her background, design philosophy and approach to architecture.</p>
+      <!-- Edit the CV: copy one <li> for each role, school or award. -->
+      <div class="cv-block">
+        <h3>Experience</h3>
+        <ul>
+          <li><time>20XX to now</time><div><strong>Role title</strong><span>Studio name, City</span><p>One line on what you worked on.</p></div></li>
+          <li><time>20XX to 20XX</time><div><strong>Role title</strong><span>Studio name, City</span><p>One line on what you worked on.</p></div></li>
+        </ul>
+      </div>
+      <div class="cv-block">
+        <h3>Education</h3>
+        <ul>
+          <li><time>20XX to 20XX</time><div><strong>Degree, Architecture</strong><span>University, City</span></div></li>
+        </ul>
+      </div>
+      <div class="cv-block">
+        <h3>Skills</h3>
+        <ul class="tags"><li>Architectural design</li><li>Graphic design</li><li>Hand drawing</li><li>Illustration</li></ul>
+      </div>
+    </div>
   </section>
 
   <section id="contact" class="contact">
@@ -58,6 +152,20 @@
   </section>
 </main>
 <footer><span>© 2026 Yesugen</span><span>Architecture portfolio</span></footer>
+<dialog class="viewer" id="viewer" aria-labelledby="v-title">
+  <div class="v-bar"><span id="v-count"></span><button class="btn" type="button" data-close>Close</button></div>
+  <div class="v-body">
+    <div class="frame v-img"><img id="v-img" alt=""></div>
+    <article class="v-post">
+      <header class="v-head"><span class="v-avatar" aria-hidden="true">Y</span><div><strong>yesugen</strong><time id="v-date"></time></div></header>
+      <h3 id="v-title"></h3>
+      <p id="v-desc"></p>
+      <p class="v-meta" id="v-meta"></p>
+      <div class="v-thumbs" id="v-thumbs"></div>
+      <div class="v-nav"><button class="btn" type="button" data-dir="-1">Prev</button><button class="btn next" type="button" data-dir="1">Next</button></div>
+    </article>
+  </div>
+</dialog>
 <script src="js/main.js"></script>
 </body>
 </html>
